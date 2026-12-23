@@ -3,7 +3,7 @@
 
 package:
   name: r-osd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d7742980311db53ee556c976a4a9c5f4a71f97eab3d39838cacdb36c4bb8c9df
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
